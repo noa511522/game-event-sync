@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-12-08 16:05",
+  "last_updated": "2026-12-09 14:24",
   "events": [
     {
       "title": "Fate/Grand Order × リアル脱出ゲーム「謎特異点 FINAL 無間冤罪地獄からの脱出」開催記念キャンペーン",
       "start_date": "2026-12-07",
       "end_date": "2026-12-14",
-      "description": "リアル脱出ゲーム第3弾の開催を記念したゲーム内キャンペーン。特別ログインボーナスとして、聖晶石やキャンペーン限定概念礼装「☆4(SR)無間冤罪地獄からの脱出」がプレゼントされる。",
+      "description": "リアル脱出ゲーム最新作の開催を記念したゲーム内キャンペーン。最大聖晶石2個や限定概念礼装「☆4(SR)無間冤罪地獄からの脱出」が獲得できるログインボーナス（12月15日3:59まで受取可）のほか、過去の謎特異点記念クエストの復刻などが実施されます。",
       "category": "game",
       "links": [
         {
           "name": "Fate/Grand Order 公式サイト お知らせ",
-          "url": "https://www.fate-go.jp/"
+          "url": "https://news.fate-go.jp/"
         }
       ],
       "app_name": "FGO"
@@ -19,26 +19,54 @@
       "title": "メインクエストクリア応援キャンペーン",
       "start_date": "2026-12-01",
       "end_date": "2026-12-31",
-      "description": "期間限定で開催されるメインクエスト進行応援キャンペーン。12月開催予定の「クリスマス2026」参加条件等に向けて、未クリアのメインクエストを進めるための支援施策が実施されている。",
+      "description": "メインクエスト進行を応援するゲーム内キャンペーン。「アフタータイムのはじまり」までのメインクエスト消費APが1/4になる施策の期間延長や、聖晶石・育成素材が手に入る週替わりの「メインクエスト進行度ミッション」が開催されています。",
       "category": "game",
       "links": [
         {
           "name": "Fate/Grand Order 公式サイト お知らせ",
-          "url": "https://www.fate-go.jp/"
+          "url": "https://news.fate-go.jp/"
         }
       ],
       "app_name": "FGO"
     },
     {
-      "title": "期間限定イベント「クリスマス2026」",
+      "title": "クリスマス2026",
       "start_date": "2026-12-16",
       "end_date": "2026-12-31",
-      "description": "2026年12月に開幕が予告されている期間限定クリスマスイベント。恒例のプレゼント抽選（ボックスガチャ）が実施され、メインクエスト（参加条件：アフタータイムのはじまりクリア）を進めることでイベント限定配布サーヴァントが正式加入する。",
+      "description": "2026年12月中旬開幕予定のクリスマスイベント。イベントアイテムを集めて挑戦するプレゼント抽選（ボックスガチャ）や、イベント限定の配布サーヴァントが登場します。メインクエスト参加条件は「アフタータイムのはじまり」クリアですが、メイン以外のフリークエスト等は特異点Fクリアからプレイ可能です。",
       "category": "game",
       "links": [
         {
-          "name": "Fate/Grand Order 公式サイト お知らせ",
-          "url": "https://www.fate-go.jp/"
+          "name": "Fate/Grand Order 公式サイト イベント予告",
+          "url": "https://news.fate-go.jp/"
+        }
+      ],
+      "app_name": "FGO"
+    },
+    {
+      "title": "Fate/Grand Order × リアル脱出ゲーム「謎特異点 FINAL 無間冤罪地獄からの脱出」",
+      "start_date": "2026-12-10",
+      "end_date": "2027-01-24",
+      "description": "FGOとリアル脱出ゲーム（SCRAP）によるコラボイベントのファイナル公演。東京・リアル脱出ゲーム原宿店（2026年12月10日～2027年1月24日）を皮切りに、愛知（2027年2月4日～2月28日）、大阪（2027年春）で開催。地獄の法廷を舞台に、冤罪をかけられたマシュたちの無罪を証明し特異点からの脱出を目指す体験型謎解きイベントです。",
+      "category": "real",
+      "links": [
+        {
+          "name": "「謎特異点 FINAL 無間冤罪地獄からの脱出」特設サイト",
+          "url": "https://realdgame.jp/s/fgo2026/"
+        }
+      ],
+      "app_name": "FGO"
+    },
+    {
+      "title": "Fate/Grand Order カルデア学園 ウィンターキャンプ 2026-2027（栃木会場）",
+      "start_date": "2026-12-13",
+      "end_date": "2026-12-13",
+      "description": "栃木県・宇都宮市文化会館 大ホールにて開催されるリアルイベントおよび公式生放送。キャスト（大久保瑠美、新垣樽助、高橋花林）によるスタッフトークや配信、会場限定展示、オリジナルグッズの販売などが行われます。",
+      "category": "real",
+      "links": [
+        {
+          "name": "「Fate/Grand Order カルデア学園 ウィンターキャンプ 2026-2027」特設サイト",
+          "url": "https://fes.fate-go.jp/winter/26-27/"
         }
       ],
       "app_name": "FGO"
@@ -46,113 +74,115 @@
     {
       "title": "Fate/Grand Order × ローソン キャンペーン",
       "start_date": "2026-12-08",
-      "end_date": "2026-12-21",
-      "description": "全国のローソン店舗等にて実施されるコラボキャンペーン。対象商品購入での描き下ろしクリアファイル（ネモ/ノア、妖精騎士トリスタン／バーヴァン・シー、蘆屋道満）配布や店頭グッズ販売、@Loppi・HMVでの限定グッズ予約受付などが行われる。",
+      "end_date": "2027-02-22",
+      "description": "全国のローソン店舗および@Loppi・HMVで実施されるタイアップキャンペーン。対象のお菓子購入でもらえるオリジナルクリアファイル（全6種）の配布や、日本版・中国版の描き下ろしイラストを用いた限定オリジナルグッズの予約・販売が行われます。",
       "category": "real",
       "links": [
         {
-          "name": "ローソン 公式サイト キャンペーン情報",
+          "name": "ローソン 公式サイト",
           "url": "https://www.lawson.co.jp/"
         }
       ],
       "app_name": "FGO"
     },
     {
-      "title": "リアル脱出ゲーム「謎特異点 FINAL 無間冤罪地獄からの脱出」",
-      "start_date": "2026-12-10",
-      "end_date": "2027-05-09",
-      "description": "FGO PROJECTとSCRAPによる体験型リアル脱出ゲームの第3弾。東京（リアル脱出ゲーム 原宿店：2026年12月10日～2027年1月24日）、愛知（リアル脱出ゲーム 名古屋店：2027年2月4日～2027年2月28日）、大阪（リアル脱出ゲーム 大阪心斎橋店：2027年4月2日～2027年5月9日）の3都市を巡回開催。",
-      "category": "real",
-      "links": [
-        {
-          "name": "「謎特異点 FINAL」公式サイト",
-          "url": "https://realdgame.jp/s/fgo2026/"
-        }
-      ],
-      "app_name": "FGO"
-    },
-    {
-      "title": "カルデア学園ウィンターキャンプ 栃木会場（冬祭りリアルイベント）",
-      "start_date": "2026-12-13",
-      "end_date": "2026-12-13",
-      "description": "宇都宮市民文化会館大ホールにて開催されるFGO冬祭りリアルイベント。キャストトークや新情報の解禁ステージ（出演：大久保瑠美、新垣樽助、高橋花林）が予定されており、生放送配信も実施される。",
-      "category": "real",
-      "links": [
-        {
-          "name": "Fate/Grand Order 公式サイト",
-          "url": "https://www.fate-go.jp/"
-        }
-      ],
-      "app_name": "FGO"
-    },
-    {
-      "title": "大型クリスマスストーリーイベント「A.C.P.U.! HO HO HOLD IT!」",
+      "title": "ストーリーイベント「A.C.P.U.! HO HO HOLD IT!」",
       "start_date": "2026-12-03",
-      "end_date": "2026-12-24",
-      "description": "地上で新たな生活を始めたアーク市民を大雪が襲う中、市民の安全を守るためA.C.P.U.が非常用飛行艦を改造しプレゼントを届ける「ファーストクリスマス」作戦を描くゲーム内ストーリーイベント。ミニゲーム「Mecha Patrol Drift」や21日間のログインボーナスなども実施。",
+      "end_date": "2026-12-31",
+      "description": "地上で新たな生活を始めたアークの市民たちを突然の大雪が襲う中、A.C.P.U.が非常用飛行艦を改造してプレゼントを届ける冬限定ストーリーイベント。チャレンジステージやミニゲーム「MECHA PATROL DRIFT」などが開催されます。",
       "category": "game",
       "links": [
         {
-          "name": "勝利の女神：NIKKE 公式サイト",
+          "name": "NIKKE 公式サイト",
           "url": "https://nikke-jp.com/"
         },
         {
-          "name": "勝利の女神：NIKKE 公式X",
+          "name": "NIKKE 公式X（旧Twitter）",
           "url": "https://x.com/NIKKE_japan"
         }
       ],
       "app_name": "勝利の女神NIKKE"
     },
     {
-      "title": "期間限定特殊募集：SSRニケ「ブレッディ：サンタシュトーレン」",
+      "title": "21 Days Loginイベント「COZY ROZY X-MAS」",
+      "start_date": "2026-12-08",
+      "end_date": "2027-01-05",
+      "description": "期間中21日間のログインで、アンカーの限定コスチューム「イノセントメイド：もこもこマフラー」や募集チケット、育成素材などの報酬を獲得できるログインキャンペーンです。",
+      "category": "game",
+      "links": [
+        {
+          "name": "NIKKE 公式サイト",
+          "url": "https://nikke-jp.com/"
+        }
+      ],
+      "app_name": "勝利の女神NIKKE"
+    },
+    {
+      "title": "特殊募集：ブレッディ：サンタシュトーレン",
       "start_date": "2026-12-03",
       "end_date": "2026-12-24",
-      "description": "サンタ衣装を身にまとったSSRニケ「ブレッディ：サンタシュトーレン」（CV：大空直美）が特殊募集に登場。期間中はピックアップ対象として出現率が上昇。",
+      "description": "クリスマス限定の新SSRニケ「ブレッディ：サンタシュトーレン」（CV：大空直美）が特殊募集に登場。味方の攻撃能力を強化し、広範囲攻撃を行う風圧コードの火力型ニケです。",
       "category": "gacha",
       "links": [
         {
-          "name": "勝利の女神：NIKKE 公式サイト",
+          "name": "NIKKE 公式サイト",
           "url": "https://nikke-jp.com/"
-        },
-        {
-          "name": "勝利の女神：NIKKE 公式X",
-          "url": "https://x.com/NIKKE_japan"
         }
       ],
       "app_name": "勝利の女神NIKKE"
     },
     {
-      "title": "期間限定特殊募集：SSRニケ「キリ：ブラインドルドルフ」",
-      "start_date": "2026-12-03",
-      "end_date": "2026-12-24",
-      "description": "トナカイをモチーフにした衣装姿のSSRニケ「キリ：ブラインドルドルフ」（CV：川口莉奈）がゲーム内の特殊募集に登場。",
+      "title": "特殊募集：キリ：ブラインドルドルフ",
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-31",
+      "description": "クリスマス限定の新SSRニケ「キリ：ブラインドルドルフ」（CV：川口莉奈）が特殊募集に登場。特定条件下で攻撃力が大幅に上昇する風圧コードの火力型ニケです。",
       "category": "gacha",
       "links": [
         {
-          "name": "勝利の女神：NIKKE 公式サイト",
+          "name": "NIKKE 公式サイト",
           "url": "https://nikke-jp.com/"
-        },
-        {
-          "name": "勝利の女神：NIKKE 公式X",
-          "url": "https://x.com/NIKKE_japan"
         }
       ],
       "app_name": "勝利の女神NIKKE"
     },
     {
-      "title": "勝利の女神：NIKKE × and GALLERY コラボカフェ「STARLIGHT CHRISTMAS CAFE」",
+      "title": "期間限定再募集：ディーゼル＆ブリッド 冬限定復刻ガチャ",
+      "start_date": "2026-12-03",
+      "end_date": "2026-12-24",
+      "description": "冬限定SSRニケ「ディーゼル：ウィンタースイーツ」（CV：高橋李依）および「ブリッド：サイレントトラック」（CV：上田瞳）が期間限定で復刻ピックアップされます。",
+      "category": "gacha",
+      "links": [
+        {
+          "name": "NIKKE 公式サイト",
+          "url": "https://nikke-jp.com/"
+        }
+      ],
+      "app_name": "勝利の女神NIKKE"
+    },
+    {
+      "title": "コスチュームガチャ：ロザンナ「ヴェイルド・ピオニー」",
+      "start_date": "2026-12-03",
+      "end_date": "2026-12-31",
+      "description": "専用ボイスやバーストスキルカットシーンが付属するロザンナの限定コスチューム「ヴェイルド・ピオニー」が入手可能なコスチュームガチャです。",
+      "category": "gacha",
+      "links": [
+        {
+          "name": "NIKKE 公式サイト",
+          "url": "https://nikke-jp.com/"
+        }
+      ],
+      "app_name": "勝利の女神NIKKE"
+    },
+    {
+      "title": "NIKKE × and GALLERY コラボカフェ「STARLIGHT CHRISTMAS CAFE」",
       "start_date": "2026-12-09",
       "end_date": "2027-01-11",
-      "description": "and GALLERYの4店舗（有楽町・なんば2号店・名古屋2号店・福岡 ※福岡店は12月30日まで）にて開催されるクリスマスコラボカフェ。冬のデートをテーマにした描き起こしイラストのコラボメニューや限定グッズを展開。",
+      "description": "冬のデートをテーマにした描き下ろしイラストのグッズ販売やコラボメニューを展開。有楽町・なんば2号店・名古屋2号店・福岡の4店舗で開催（福岡店は12月30日まで）。",
       "category": "real",
       "links": [
         {
-          "name": "勝利の女神：NIKKE 公式サイト",
-          "url": "https://nikke-jp.com/"
-        },
-        {
-          "name": "勝利の女神：NIKKE 公式X",
-          "url": "https://x.com/NIKKE_japan"
+          "name": "and GALLERY 公式サイト",
+          "url": "https://collabo-cafe.com/events/category/goddess-of-victory-nikke/"
         }
       ],
       "app_name": "勝利の女神NIKKE"
@@ -161,250 +191,216 @@
       "title": "勝利の女神：NIKKE × PARCO GAMES コラボイベント「G“IF”T from Goddess」",
       "start_date": "2026-12-11",
       "end_date": "2026-12-27",
-      "description": "渋谷PARCO B1F「GALLERY X BY PARCO」で開催される展示会＆ポップアップストア。渋谷のストリートカルチャーをまとったゴッデス部隊の描き下ろしイラスト展示や、会場限定グッズおよびアパレルの販売を実施。",
+      "description": "渋谷PARCO B1F GALLERY X BY PARCOにて開催されるゴッデス部隊にフォーカスした展示会＆ポップアップストア。渋谷ストリートファッション姿の限定描き下ろし展示やグッズ販売を実施。",
       "category": "real",
       "links": [
         {
-          "name": "勝利の女神：NIKKE 公式サイト",
-          "url": "https://nikke-jp.com/"
+          "name": "PARCO GAMES 公式サイト",
+          "url": "https://games.parco.jp/news/detail/?id=166"
         },
         {
-          "name": "勝利の女神：NIKKE 公式X",
-          "url": "https://x.com/NIKKE_japan"
+          "name": "PR TIMES プレスリリース",
+          "url": "https://prtimes.jp/main/html/rd/p/000004197.000003639.html"
         }
       ],
       "app_name": "勝利の女神NIKKE"
     },
     {
-      "title": "コミックマーケット109 出展",
-      "start_date": "2026-12-29",
-      "end_date": "2026-12-31",
-      "description": "東京ビッグサイトで開催される「コミックマーケット109」に『勝利の女神：NIKKE』が企業ブース出展。指揮官向けの特別企画や記念アイテムの展開が予定されている。",
-      "category": "real",
+      "title": "イベント「劇場版もふもふ号：ドタバタキッチン」",
+      "start_date": "2026-11-11",
+      "end_date": "2026-12-23",
+      "description": "決められた個数の材料を組み合わせてスイーツを調理・提供する店舗経営ミニゲームイベント。注文客の待ち時間管理やフィーバータイムを活用して高評価を獲得し、星玉や運命の足跡、自塑樹脂などの報酬が入手できます。",
+      "category": "game",
       "links": [
         {
-          "name": "勝利の女神：NIKKE 公式サイト",
-          "url": "https://nikke-jp.com/"
-        },
-        {
-          "name": "勝利の女神：NIKKE 公式X",
-          "url": "https://x.com/NIKKE_japan"
+          "name": "崩壊：スターレイル 公式サイト",
+          "url": "https://hsr.hoyoverse.com/ja-jp/home"
         }
       ],
-      "app_name": "勝利の女神NIKKE"
+      "app_name": "崩壊スターレイル"
     },
     {
-      "title": "Ver.4.8「フィルムから来た旅人」予告番組",
+      "title": "イベント「スターピースフェスティバル：スターへの道」",
+      "start_date": "2026-11-11",
+      "end_date": "2026-12-23",
+      "description": "2段階の戦闘で構成されたスコアアタック形式の戦闘イベント。「バイオプロダクト」「再帰方程式」「配信者戦争」「深層の悪夢」「暴走おもちゃ」などの各ステージでハイスコアを達成することで星玉や各種育成素材を獲得できます。",
+      "category": "game",
+      "links": [
+        {
+          "name": "崩壊：スターレイル 公式サイト",
+          "url": "https://hsr.hoyoverse.com/ja-jp/home"
+        }
+      ],
+      "app_name": "崩壊スターレイル"
+    },
+    {
+      "title": "コスチューム獲得イベント「スペース美学・幻楽のファッションショー」",
+      "start_date": "2026-11-11",
+      "end_date": "2026-12-23",
+      "description": "星神☆アッハの専用コスチューム「群星ロッタリー」が目玉報酬として手に入るボックスガチャ形式のゲーム内イベント。1回目は無料で挑戦可能となっています。",
+      "category": "game",
+      "links": [
+        {
+          "name": "崩壊：スターレイル 公式サイト",
+          "url": "https://hsr.hoyoverse.com/ja-jp/home"
+        }
+      ],
+      "app_name": "崩壊スターレイル"
+    },
+    {
+      "title": "イベント跳躍「群星を欺く大芝居」（星神☆アッハ ピックアップ）",
+      "start_date": "2026-11-11",
+      "end_date": "2026-12-22",
+      "description": "Ver.4.7期間中常時開催される限定跳躍。新限定星5キャラクター「星神☆アッハ（愉悦・量子）」および光円錐跳躍にて限定星5光円錐「はじめの『アッハ』が響く時」の出現率が大幅アップします。",
+      "category": "gacha",
+      "links": [
+        {
+          "name": "崩壊：スターレイル 公式サイト",
+          "url": "https://hsr.hoyoverse.com/ja-jp/home"
+        }
+      ],
+      "app_name": "崩壊スターレイル"
+    },
+    {
+      "title": "イベント跳躍「Ver.4.7後半 復刻跳躍」（黄泉 / 丹恒・飲月 / 景元）",
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-22",
+      "description": "新育成強化システム「奇縁星魂」の実装に合わせ、限定星5キャラクター「黄泉」「丹恒・飲月」「景元」の3名が同時に復刻ピックアップされるイベント跳躍です。",
+      "category": "gacha",
+      "links": [
+        {
+          "name": "崩壊：スターレイル 公式サイト",
+          "url": "https://hsr.hoyoverse.com/ja-jp/home"
+        }
+      ],
+      "app_name": "崩壊スターレイル"
+    },
+    {
+      "title": "Ver.4.8「フィルムから来た旅人」予告番組 生放送",
       "start_date": "2026-12-11",
       "end_date": "2026-12-11",
-      "description": "公式YouTubeチャンネル等にて20:30（JST）より配信される公式生放送。『ゼンレスゾーンゼロ』コラボレーションの詳細（エレン・ジョー、アストラ・ヤオの参戦等）や、Ver.4.8の新ストーリー・最新アップデート情報が公開予定。",
+      "description": "公式YouTubeチャンネルにて2026年12月11日20:30（JST）より配信予定の公式情報生放送。「ゼンレスゾーンゼロ」コラボ（エレンやアストラの登場）や新バージョンの最新情報、引き換えコードが公開されます。",
       "category": "real",
       "links": [
         {
           "name": "崩壊：スターレイル 公式YouTubeチャンネル",
-          "url": "https://www.youtube.com/@Houkaistarrail_JP"
+          "url": "https://www.youtube.com/@Houkaistarrail_jp"
         },
         {
-          "name": "崩壊：スターレイル 公式サイト",
-          "url": "https://hsr.hoyoverse.com/"
+          "name": "崩壊：スターレイル 公式X",
+          "url": "https://twitter.com/houkaistarrail"
         }
       ],
       "app_name": "崩壊スターレイル"
     },
     {
-      "title": "劇場版もふもふ号：ドタバタキッチン",
-      "start_date": "2026-11-11",
-      "end_date": "2026-12-23",
-      "description": "注文に応じてスイーツを調理・提供する店舗経営・調理ミニゲームイベント。星玉、運命の足跡、自塑樹脂、限定チャット吹き出し「キッチン一番！」などの報酬を獲得可能。",
-      "category": "game",
-      "links": [
-        {
-          "name": "崩壊：スターレイル 公式サイト",
-          "url": "https://hsr.hoyoverse.com/"
-        }
-      ],
-      "app_name": "崩壊スターレイル"
-    },
-    {
-      "title": "スターピースフェスティバル：スターへの道",
-      "start_date": "2026-11-11",
-      "end_date": "2026-12-23",
-      "description": "オーディション形式のステージで高評価（ランクSS）を目指す戦闘挑戦型イベント。星玉、運命の足跡、遺物残骸、限定メダルなどの報酬が用意されている。",
-      "category": "game",
-      "links": [
-        {
-          "name": "崩壊：スターレイル 公式サイト",
-          "url": "https://hsr.hoyoverse.com/"
-        }
-      ],
-      "app_name": "崩壊スターレイル"
-    },
-    {
-      "title": "奇物宝庫トレジャー",
-      "start_date": "2026-11-11",
-      "end_date": "2026-12-23",
-      "description": "ミッションをクリアして宝箱を開放し、高品質なレベル最大（Lv.15）の星5遺物や各種育成素材を獲得できるイベント。",
-      "category": "game",
-      "links": [
-        {
-          "name": "崩壊：スターレイル 公式サイト",
-          "url": "https://hsr.hoyoverse.com/"
-        }
-      ],
-      "app_name": "崩壊スターレイル"
-    },
-    {
-      "title": "世を満たす異器",
+      "title": "次なる新章「ムメイカイ」航路公開 ＆ Ver.5.0 キャラクター予告",
       "start_date": "2026-12-11",
-      "end_date": "2026-12-23",
-      "description": "イベント期間中、「侵蝕トンネル」の挑戦に成功した際に得られるトンネル遺物報酬が2倍になる育成応援イベント（2倍報酬の受け取り回数には上限あり）。",
-      "category": "game",
+      "end_date": "2026-12-12",
+      "description": "公式SNS等にて、12月11日に新世界「ムメイカイ（終末の果て、もうひとつの銀河）」の新航路情報が公開され、翌12月12日にはVer.5.0の新キャラクター予告が順次公開されます。",
+      "category": "real",
       "links": [
         {
-          "name": "崩壊：スターレイル 公式サイト",
-          "url": "https://hsr.hoyoverse.com/"
+          "name": "崩壊：スターレイル 公式X",
+          "url": "https://twitter.com/houkaistarrail"
         }
       ],
       "app_name": "崩壊スターレイル"
     },
     {
-      "title": "イベント跳躍「其の最初の反響」",
-      "start_date": "2026-11-11",
-      "end_date": "2026-12-23",
-      "description": "星神としてプレイアブル参戦した限定星5キャラクター「星神・アッハ（愉悦・量子）」およびモチーフ星5光円錐「其の最初の反響」の出現率がアップするイベント跳躍。",
-      "category": "gacha",
-      "links": [
-        {
-          "name": "崩壊：スターレイル 公式サイト",
-          "url": "https://hsr.hoyoverse.com/"
-        }
-      ],
-      "app_name": "崩壊スターレイル"
-    },
-    {
-      "title": "Ver.4.7後半復刻イベント跳躍（黄泉 / 丹恒・飲月 / 景元）",
-      "start_date": "2026-12-02",
-      "end_date": "2026-12-23",
-      "description": "新強化要素「奇縁星魂」の対象となった限定星5キャラクター「黄泉」「丹恒・飲月」「景元」および各モチーフ星5光円錐が復刻登場するイベント跳躍。",
-      "category": "gacha",
-      "links": [
-        {
-          "name": "崩壊：スターレイル 公式サイト",
-          "url": "https://hsr.hoyoverse.com/"
-        }
-      ],
-      "app_name": "崩壊スターレイル"
-    },
-    {
-      "title": "『崩壊：スターレイル』×『ゼンレスゾーンゼロ』コラボイベント「フィルムから来た旅人」",
-      "start_date": "2026-12-23",
-      "end_date": "2027-02-03",
-      "description": "Ver.4.8アップデートと同時に開幕する大型コラボイベント。『ゼンレスゾーンゼロ』より限定星5キャラクター「アストラ・ヤオ（調和・量子）」が全プレイヤーへログイン無料配布されるほか、「エレン・ジョー」の実装や特別ストーリーが展開される。",
-      "category": "game",
-      "links": [
-        {
-          "name": "崩壊：スターレイル 公式サイト",
-          "url": "https://hsr.hoyoverse.com/"
-        }
-      ],
-      "app_name": "崩壊スターレイル"
-    },
-    {
-      "title": "Ver.9.1「新たなる刻へ」＆秋フェスイベント",
+      "title": "Ver.9.1テーマイベント「出会い♪思い出のトイハウス」＆第2部後日談「海が炎の声で歌っている」",
       "start_date": "2026-10-22",
       "end_date": "2026-12-24",
-      "description": "Ver.9.1大型アップデートに伴うゲーム内イベント。第二部後日談「海が炎の声で歌っている」が追加され、テーマフェス「華火！お友達！秋フェス！」やボーナスイベント「追憶の銀の海」「スイートマーケット」などが開催。ログインや任務達成でS級キャラカード、武器・衣装選択箱、補給チケットなどの報酬を獲得できます。",
+      "description": "ゲーム内テーマイベント「出会い♪思い出のトイハウス」では、ミニアーケードの運営を通じて「残星のさすらい人」新衣装「微睡みの回想」、水晶、根源のプリズム、勲章「歳月の童話」などを獲得可能です。また、メインストーリー第2部後日談「海が炎の声で歌っている」も開催されています。",
       "category": "game",
       "links": [
         {
           "name": "崩壊3rd 公式サイト ニュース",
-          "url": "https://houkai3rd.hoyoverse.com/ja-jp/news"
-        },
-        {
-          "name": "崩壊3rd 公式X",
-          "url": "https://twitter.com/houkai3rd"
+          "url": "https://www.houkai3rd.com/"
         }
       ],
       "app_name": "崩壊3rd"
     },
     {
-      "title": "Ver.9.1 テーマイベント「出会い♪思い出のトイハウス」",
+      "title": "Ver.9.1「新たなる刻へ」記念ログインキャンペーン・秋フェス",
       "start_date": "2026-10-22",
       "end_date": "2026-12-24",
-      "description": "ゲーム内で開催されるVer.9.1のテーマイベント。指定のイベント任務を達成することで、「残星のさすらい人」専用新衣装「微睡みの回想」、水晶、根源のプリズム、限定記念勲章などの報酬を獲得できます。",
+      "description": "期間中のゲーム内ログインおよび記念任務達成で、補給チケット（最大55連相当）、S級キャラ選択ボックス、限定装備・衣装選択箱などを獲得できる特別キャンペーンです。",
       "category": "game",
       "links": [
         {
           "name": "崩壊3rd 公式サイト ニュース",
-          "url": "https://houkai3rd.hoyoverse.com/ja-jp/news"
+          "url": "https://www.houkai3rd.com/"
         }
       ],
       "app_name": "崩壊3rd"
     },
     {
-      "title": "Ver.9.1 カーニバル補給・各種復刻補給",
+      "title": "Ver.9.1 後半装備補給・復刻カーニバル補給",
       "start_date": "2026-10-22",
       "end_date": "2026-12-24",
-      "description": "新S級キャラクター「刻の律者」のキャラ補給（初回10連無料）をはじめ、「癒護の羽」の復刻補給、歴代人気キャラクターが順次ローテーション登場するカーニバルキャラ補給・武装補給、各種服装補給が期間限定で開催されています。",
+      "description": "新登場のS級キャラ・夢追い人「刻の律者」関連の補給をはじめ、Ver.9.1期間中にはコネクター「セナディア」補給、各種武装補給、および限定キャラ・装備の復刻カーニバル補給が順次開催されています。",
       "category": "gacha",
       "links": [
         {
           "name": "崩壊3rd 公式サイト ニュース",
-          "url": "https://houkai3rd.hoyoverse.com/ja-jp/news"
-        },
-        {
-          "name": "崩壊3rd 公式X",
-          "url": "https://twitter.com/houkai3rd"
+          "url": "https://www.houkai3rd.com/"
         }
       ],
       "app_name": "崩壊3rd"
     },
     {
-      "title": "Ver.9.2 アップデート＆新シーズンイベント（次回バージョン）",
+      "title": "Ver.9.2 バージョンアップデート",
       "start_date": "2026-12-24",
-      "end_date": "2027-02-05",
-      "description": "Ver.9.1終了後に実施予定の次期バージョンアップデート。「残星のさすらい人（ヴィタ）」の強化DLCシステムや新コネクターの実装、新衣装の追加、各種復刻補給・補給ショップの更新などが予定されています。",
+      "end_date": "2027-02-18",
+      "description": "Ver.9.1に続く次期大型バージョンアップデート。新メインストーリー、新規テーマイベント、新バトルスーツ・装備の実装や各種機能改善などが予定されています。",
       "category": "game",
       "links": [
         {
           "name": "崩壊3rd 公式サイト",
-          "url": "https://houkai3rd.hoyoverse.com/"
-        },
-        {
-          "name": "崩壊3rd 公式X",
-          "url": "https://twitter.com/houkai3rd"
+          "url": "https://www.houkai3rd.com/"
         }
       ],
       "app_name": "崩壊3rd"
     },
     {
-      "title": "Ver.3.8後半 復刻キャラクター集音（秧秧・玄翎 / 穂穂 / 緋雪）",
-      "start_date": "2026-12-03",
+      "title": "第二ソラリス：題なき夢",
+      "start_date": "2026-11-12",
       "end_date": "2026-12-21",
-      "description": "星5共鳴者「秧秧・玄翎」（集音：羽根が導くは数多の祈声）、「穂穂」（集音：雨が言祝ぐは蓮の香り）、「緋雪」（集音：雪に映るは千の未来）およびそれぞれのモチーフ武器が期間限定で復刻登場します。",
-      "category": "gacha",
+      "description": "Ver3.8テーマイベント。シミュレーション育成形式のゲームとなっており、授業や課外活動などのスケジュールを組んで漂泊者のステータスを伸ばし、選択や行動によって多様なエンディングを楽しめるイベントです。",
+      "category": "game",
       "links": [
         {
           "name": "『鳴潮』公式サイト",
-          "url": "https://wutheringwaves.kurogames.com/jp/"
-        },
-        {
-          "name": "『鳴潮』公式X",
-          "url": "https://x.com/WW_JP_Official"
+          "url": "https://wutheringwaves.kurogames.com/jp/main"
         }
       ],
       "app_name": "鳴潮"
     },
     {
-      "title": "選択型復刻集音「追憶の響きⅡ」",
+      "title": "ログインイベント「過ぎし夢のプレゼント」",
       "start_date": "2026-11-12",
       "end_date": "2026-12-21",
-      "description": "Ver.3.8期間中に開催される特別集音。星5共鳴者「ツバキ」「ロココ」「フィービー」「ブラント」の中から指定した1体を選択してピックアップ対象に設定できます。",
-      "category": "gacha",
+      "description": "Ver3.8期間中に実施されるログインボーナスイベント。期間中にログインすることで限定ガチャ石（浮金波紋）や恒常ガチャ石（鍛造波紋）などを獲得できます。",
+      "category": "game",
       "links": [
         {
           "name": "『鳴潮』公式サイト",
-          "url": "https://wutheringwaves.kurogames.com/jp/"
+          "url": "https://wutheringwaves.kurogames.com/jp/main"
+        }
+      ],
+      "app_name": "鳴潮"
+    },
+    {
+      "title": "ルーレットイベント「ブブ企画・準備」",
+      "start_date": "2026-12-03",
+      "end_date": "2026-12-17",
+      "description": "デイリー活躍度を溜めて獲得したコインを消費し、ルーレットを回して星声や各種育成素材を入手できる期間限定依頼イベントです。",
+      "category": "game",
+      "links": [
+        {
+          "name": "『鳴潮』公式サイト",
+          "url": "https://wutheringwaves.kurogames.com/jp/main"
         }
       ],
       "app_name": "鳴潮"
@@ -413,117 +409,105 @@
       "title": "戦闘イベント「夢見の巡り」",
       "start_date": "2026-12-03",
       "end_date": "2026-12-21",
-      "description": "指定されたメイン共鳴者1体とサポート共鳴者2体を編成し、「沈殿物」を装備して制限時間内に敵を全滅させる戦闘イベント。お試しキャラも利用可能で、星声や育成素材を獲得できます。",
+      "description": "指定された共鳴者を編成して連続でバトルステージを攻略する戦闘イベント。ステージを進めるごとに共鳴者の能力が段階的に強化されます。",
       "category": "game",
       "links": [
         {
           "name": "『鳴潮』公式サイト",
-          "url": "https://wutheringwaves.kurogames.com/jp/"
+          "url": "https://wutheringwaves.kurogames.com/jp/main"
         }
       ],
       "app_name": "鳴潮"
     },
     {
-      "title": "依頼イベント「ブブ企画・準備」",
-      "start_date": "2026-12-03",
-      "end_date": "2026-12-17",
-      "description": "期間中のデイリー依頼等を達成してスタンプを集め、様々な育成素材や報酬と交換できる期間限定イベントです。",
-      "category": "game",
-      "links": [
-        {
-          "name": "『鳴潮』公式サイト",
-          "url": "https://wutheringwaves.kurogames.com/jp/"
-        }
-      ],
-      "app_name": "鳴潮"
-    },
-    {
-      "title": "ログインボーナス「風のゆくさき」",
+      "title": "ログインイベント「風のゆくさき」",
       "start_date": "2026-12-07",
       "end_date": "2026-12-21",
-      "description": "開催期間中に累計ログインすることで、星声や結晶波長溶剤などの各種アイテムを受け取ることができるログインボーナスイベントです。",
+      "description": "Ver3.8後半に開催される追加のログインボーナスイベント。指定日数のログインを達成することで育成素材や各種ゲーム内アイテムを獲得できます。",
       "category": "game",
       "links": [
         {
           "name": "『鳴潮』公式サイト",
-          "url": "https://wutheringwaves.kurogames.com/jp/"
+          "url": "https://wutheringwaves.kurogames.com/jp/main"
         }
       ],
       "app_name": "鳴潮"
     },
     {
-      "title": "育成応援イベント「響き渡る音弦」（無音区ドロップ2倍）",
+      "title": "育成素材ドロップ2倍イベント「響き渡る音弦」",
       "start_date": "2026-12-14",
       "end_date": "2026-12-21",
-      "description": "期間中、無音区挑戦のクリア報酬として獲得できる音骸や育成素材が2倍になるキャンペーンです。",
+      "description": "無音区のクリア報酬受取時に消費する結晶波長板で獲得できる音骸やチューナー等の報酬が期間限定で2倍になるドロップアップイベントです。",
       "category": "game",
       "links": [
         {
           "name": "『鳴潮』公式サイト",
-          "url": "https://wutheringwaves.kurogames.com/jp/"
+          "url": "https://wutheringwaves.kurogames.com/jp/main"
         }
       ],
       "app_name": "鳴潮"
     },
     {
-      "title": "Ver.4.0 予告特別通信（生放送）",
-      "start_date": "2026-12-11",
-      "end_date": "2026-12-11",
-      "description": "2026年12月11日20:00（JST）より公式YouTube等にて配信。大型新章「永遠に灯る残り火」の新エリア「ネオユニオン」、新共鳴者「アンナ」「ルシェル」などの最新アップデート情報やシリアルコードが公開されます。",
-      "category": "real",
+      "title": "Ver3.8後半 キャラクター・武器復刻集音（秧秧・玄翎 / 穂穂 / 緋雪）",
+      "start_date": "2026-12-03",
+      "end_date": "2026-12-21",
+      "description": "星5共鳴者「秧秧・玄翎」「穂穂」「緋雪」およびそれぞれのモチーフ武器が集音（ガチャ）にて復刻ピックアップされます。",
+      "category": "gacha",
       "links": [
         {
-          "name": "『鳴潮』公式YouTubeチャンネル",
-          "url": "https://www.youtube.com/@wutheringwaves3352"
-        },
-        {
-          "name": "『鳴潮』公式X",
-          "url": "https://x.com/WW_JP_Official"
+          "name": "『鳴潮』公式サイト",
+          "url": "https://wutheringwaves.kurogames.com/jp/main"
         }
       ],
       "app_name": "鳴潮"
     },
     {
-      "title": "年間大型新章 Ver.4.0「鳴潮：永遠に灯る残り火」アップデート",
+      "title": "セレクト集音「追憶の響きⅡ」",
+      "start_date": "2026-11-12",
+      "end_date": "2026-12-21",
+      "description": "対象の星5共鳴者（ツバキ、ロココ、フィービー、ブラント）から希望の1体を選択してピックアップ指定できる期間限定セレクトガチャです。",
+      "category": "gacha",
+      "links": [
+        {
+          "name": "『鳴潮』公式サイト",
+          "url": "https://wutheringwaves.kurogames.com/jp/main"
+        }
+      ],
+      "app_name": "鳴潮"
+    },
+    {
+      "title": "Ver4.0前半 新星5共鳴者「アンナ」限定集音",
       "start_date": "2026-12-22",
-      "end_date": "2026-12-22",
-      "description": "新舞台「ネオユニオン」が解放される年間大型アップデート。新共鳴者（アンナ、ルシェル等）の実装や新たな潮汐任務、新マップ探索ギミックが多数実装されます。",
-      "category": "game",
+      "end_date": "2027-01-12",
+      "description": "新バージョン「Ver4.0」開幕に合わせて登場する新星5共鳴者「アンナ」（焦熱属性・増幅器）およびモチーフ武器の期間限定ピックアップ集音です。",
+      "category": "gacha",
       "links": [
         {
-          "name": "『鳴潮：永遠に灯る残り火』特設サイト",
-          "url": "https://new-federation.kurogames-global.com/"
-        },
-        {
           "name": "『鳴潮』公式サイト",
-          "url": "https://wutheringwaves.kurogames.com/jp/"
+          "url": "https://wutheringwaves.kurogames.com/jp/main"
         }
       ],
       "app_name": "鳴潮"
     },
     {
-      "title": "『鳴潮』×「ピザハット」コラボキャンペーン",
+      "title": "鳴潮 × ピザハット コラボキャンペーン",
       "start_date": "2026-12-01",
       "end_date": "2027-01-11",
-      "description": "全国のピザハット店舗にて開催。リンネー、千咲、鎖暝、心の限定クリアファイルやポストカード、オリジナルボックスが付属するパックの販売や、抽選でオリジナルアクリルスタンドセットが当たるキャンペーンを実施。",
+      "description": "全国のピザハット対象店舗にて開催されるタイアップキャンペーン。コラボセットの注文でオリジナル描き下ろしノベルティグッズやゲーム内アイテム引き換えコードが進呈されます。",
       "category": "real",
       "links": [
         {
-          "name": "ピザハット公式キャンペーンページ",
-          "url": "https://www.pizzahut.jp/topic/wutheringwaves/game"
-        },
-        {
-          "name": "『鳴潮』公式X",
-          "url": "https://x.com/WW_JP_Official"
+          "name": "『鳴潮』公式サイト",
+          "url": "https://wutheringwaves.kurogames.com/jp/main"
         }
       ],
       "app_name": "鳴潮"
     },
     {
-      "title": "各種メモリアルガチャ（フェス／限定／絆／誕生日／恒常）",
+      "title": "フェスメモリアルガチャ",
       "start_date": "2026-10-30",
       "end_date": "2027-03-01",
-      "description": "2027年3月1日のサービス終了に伴い、オフライン版アップデートまでの期間、アイドルを獲得できる機会として「フェスメモリアルガチャ」「限定メモリアルガチャ」「絆シリーズメモリアルガチャ」「誕生日メモリアルガチャ」等の各種メモリアルガチャが開催期間を延長して開催されています。",
+      "description": "2027年3月1日のサービス終了およびオフライン版へのアップデートに向けて開催されているメモリアルガチャです。過去に登場したフェス限定アイドルがラインナップされており、当初の予定から期間が延長されサービス終了時まで開催されています。",
       "category": "gacha",
       "links": [
         {
@@ -532,45 +516,17 @@
         },
         {
           "name": "IDOLY PRIDE 公式X",
-          "url": "https://x.com/idolypride"
+          "url": "https://twitter.com/idolypride"
         }
       ],
       "app_name": "IDOLY PRIDE"
     },
     {
-      "title": "VENUS League",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-13",
-      "description": "ゲーム内で開催されているハイスコア・育成成果を競い合う定期リーグ戦イベントです。",
-      "category": "game",
-      "links": [
-        {
-          "name": "IDOLY PRIDE 公式サイト",
-          "url": "https://idolypride.jp/"
-        }
-      ],
-      "app_name": "IDOLY PRIDE"
-    },
-    {
-      "title": "ユニオンバトル (Union Battle)",
-      "start_date": "2026-12-15",
-      "end_date": "2026-12-21",
-      "description": "ゲーム内で開催予定の定期イベント。ユニオンメンバーと協力して挑戦するスコアバトルです。",
-      "category": "game",
-      "links": [
-        {
-          "name": "IDOLY PRIDE 公式サイト",
-          "url": "https://idolypride.jp/"
-        }
-      ],
-      "app_name": "IDOLY PRIDE"
-    },
-    {
-      "title": "『IDOLY PRIDE』サービス終了告知・オフライン版アップデート予定期間",
+      "title": "限定メモリアルガチャ（Part1・Part2）",
       "start_date": "2026-10-30",
       "end_date": "2027-03-01",
-      "description": "2021年6月24日より運営されてきたスマートフォン向けアプリ『IDOLY PRIDE』が、2027年3月1日(月)11:59をもってオンラインサービスを終了することが決定。サービス終了後はストーリー閲覧やおでかけ、着替え、撮影機能等を引き続き楽しめるオフライン版（ver7.0.0）へのアップデートが予定されています。",
-      "category": "game",
+      "description": "過去に登場した期間限定★5アイドルを獲得できるメモリアルガチャです。オフライン版への移行に向け、アイドルを獲得できる機会として2027年3月1日まで期間が延長されています。",
+      "category": "gacha",
       "links": [
         {
           "name": "IDOLY PRIDE 公式サイト",
@@ -578,119 +534,145 @@
         },
         {
           "name": "IDOLY PRIDE 公式X",
-          "url": "https://x.com/idolypride"
+          "url": "https://twitter.com/idolypride"
         }
       ],
       "app_name": "IDOLY PRIDE"
     },
     {
-      "title": "ストーリーイベント「ハッピーチームM.I.C！ 《特命》大人、“がんばる”の禁止！？」",
-      "start_date": "2026-11-30",
-      "end_date": "2026-12-23",
-      "description": "期間限定ストーリーイベント。ミミ・クルル・イロハが活躍するイベント限定ストーリーやボスバトル(SPECIAL/SPECIAL+)が開催され、報酬としてジュエルや育成アイテムを獲得できます。",
-      "category": "game",
+      "title": "絆シリーズメモリアルガチャ",
+      "start_date": "2026-10-30",
+      "end_date": "2027-03-01",
+      "description": "過去に登場した絆シリーズ限定アイドルがピックアップされたメモリアルガチャです。2027年3月1日のサービス終了まで常時開催されています。",
+      "category": "gacha",
       "links": [
         {
-          "name": "公式サイト お知らせ",
-          "url": "https://priconne-redive.jp/news/event/27230/"
+          "name": "IDOLY PRIDE 公式サイト",
+          "url": "https://idolypride.jp/"
+        },
+        {
+          "name": "IDOLY PRIDE 公式X",
+          "url": "https://twitter.com/idolypride"
         }
       ],
-      "app_name": "プリコネR"
+      "app_name": "IDOLY PRIDE"
     },
     {
-      "title": "期間限定クエスト「12月深淵討伐戦」",
-      "start_date": "2026-12-04",
-      "end_date": "2026-12-08",
-      "description": "クエストに挑戦して獲得した累計スコアに応じ、各種プリンセスナイト強化アイテムが手に入る期間限定イベント。今回は風属性ボーナス。※緊急メンテナンスに伴い期間延長が告知されています。",
-      "category": "game",
+      "title": "誕生日メモリアルガチャ",
+      "start_date": "2026-10-30",
+      "end_date": "2027-03-01",
+      "description": "これまでに登場した各アイドルの誕生日限定衣装や限定★5アイドルがラインナップされたガチャです。2027年3月1日のサービス終了まで開催期間が延長されています。",
+      "category": "gacha",
       "links": [
         {
-          "name": "公式サイト お知らせ",
-          "url": "https://priconne-redive.jp/news/event/27260/"
+          "name": "IDOLY PRIDE 公式サイト",
+          "url": "https://idolypride.jp/"
+        },
+        {
+          "name": "IDOLY PRIDE 公式X",
+          "url": "https://twitter.com/idolypride"
         }
       ],
-      "app_name": "プリコネR"
+      "app_name": "IDOLY PRIDE"
     },
     {
       "title": "期間限定キャラ「クルル（クリスマス）」ピックアップガチャ",
       "start_date": "2026-11-30",
       "end_date": "2026-12-10",
-      "description": "期間限定キャラ「★3 クルル（クリスマス）」の提供割合がアップするピックアップガチャおよび「10回目ピックアップキャラ出現率3倍ガチャ」が開催されています。",
+      "description": "期間限定の新キャラ「クルル（クリスマス）」が登場し提供割合がアップするピックアップガチャ。10キャラ目の提供割合が3倍になる「10回目ピックアップキャラ出現率3倍ガチャ」も併せて開催されています。",
       "category": "gacha",
       "links": [
         {
-          "name": "公式サイト お知らせ",
-          "url": "https://priconne-redive.jp/news/gacha/27234/"
+          "name": "プリコネR 公式サイト",
+          "url": "https://priconne-redive.jp/"
         }
       ],
       "app_name": "プリコネR"
     },
     {
-      "title": "選べるプライズガチャ（クリスマス復刻）",
+      "title": "ストーリーイベント「ハッピーチームM.I.C！ 《特命》大人、“がんばる”の禁止！？」",
       "start_date": "2026-11-30",
-      "end_date": "2026-12-15",
-      "description": "対象キャラ（ミソラ(クリスマス)、ユイ(クリスマス)等）から好きなキャラをピックアップ対象として選択でき、ガチャを引くごとにプライズ報酬も獲得できるガチャです。",
-      "category": "gacha",
+      "end_date": "2026-12-14",
+      "description": "クリスマスシーズンに合わせた新作ストーリーイベント。イベント限定のストーリーが楽しめるほか、限定クエストやボスバトルをクリアして豪華報酬を獲得できます。",
+      "category": "game",
       "links": [
         {
-          "name": "公式サイト お知らせ",
-          "url": "https://priconne-redive.jp/news/gacha/27238/"
+          "name": "プリコネR 公式サイト",
+          "url": "https://priconne-redive.jp/"
         }
       ],
       "app_name": "プリコネR"
     },
     {
-      "title": "12月チャレンジクエスト",
+      "title": "12月チャレンジクエスト（β版）",
       "start_date": "2026-11-30",
       "end_date": "2026-12-31",
-      "description": "月替わりで挑戦できる高難易度クエスト。各階層をクリアすることで様々な育成アイテムや報酬を獲得できます。",
+      "description": "10体の強力なボスに挑戦し、挑戦目標の達成や初回クリア報酬・☆獲得報酬を目指す高難易度クエスト「チャレンジクエスト」のβ版が開催されています。",
       "category": "game",
       "links": [
         {
-          "name": "公式サイト お知らせ",
-          "url": "https://priconne-redive.jp/news/event/27226/"
+          "name": "プリコネR 公式サイト",
+          "url": "https://priconne-redive.jp/"
         }
       ],
       "app_name": "プリコネR"
     },
     {
-      "title": "12月上旬 ドロップ量2倍キャンペーン",
+      "title": "12月深淵討伐戦",
+      "start_date": "2026-12-04",
+      "end_date": "2026-12-11",
+      "description": "多彩なクエストに挑戦し、累計スコアに応じて報酬を獲得できる期間限定イベント。※委託先サーバー障害に伴う緊急メンテナンスの影響により、開催期間の延長が予定・検討されています。",
+      "category": "game",
+      "links": [
+        {
+          "name": "プリコネR 公式サイト",
+          "url": "https://priconne-redive.jp/"
+        },
+        {
+          "name": "プリコネR 公式X",
+          "url": "https://x.com/priconne_redive"
+        }
+      ],
+      "app_name": "プリコネR"
+    },
+    {
+      "title": "メインクエスト(VERY HARD)ドロップ量2倍キャンペーン",
       "start_date": "2026-12-08",
       "end_date": "2026-12-19",
-      "description": "メインクエスト(VERYHARD)クリア時のピュアメモリーピースや装備ドロップ量が2倍（12/8～12/19）、聖跡調査・神殿調査の報酬ドロップ量が2倍（12/8～12/15）になる育成支援キャンペーンです。",
+      "description": "期間中、メインクエスト(VERY HARD)クリア時に獲得できるピュアメモリーピース、装備アイテムやマナなどの獲得量が通常の2倍になります。",
       "category": "game",
       "links": [
         {
-          "name": "公式サイト お知らせ",
-          "url": "https://priconne-redive.jp/news/information/27222/"
+          "name": "プリコネR 公式サイト",
+          "url": "https://priconne-redive.jp/"
         }
       ],
       "app_name": "プリコネR"
     },
     {
-      "title": "クリスマス衣装キャラ「キャラ専用装備２」追加",
-      "start_date": "2026-12-21",
-      "end_date": "2026-12-21",
-      "description": "ミヤコ（クリスマス）、リノ（クリスマス）、マヒル（クリスマス）の3キャラクターに「キャラ専用装備２」が実装予定です。",
+      "title": "聖跡調査・神殿調査クエストドロップ量2倍キャンペーン",
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-15",
+      "description": "期間中、聖跡調査クエストおよび神殿調査クエストをクリアした際に獲得できる報酬量が通常の2倍になります。",
       "category": "game",
       "links": [
         {
-          "name": "公式サイト お知らせ",
-          "url": "https://priconne-redive.jp/news/update/27242/"
+          "name": "プリコネR 公式サイト",
+          "url": "https://priconne-redive.jp/"
         }
       ],
       "app_name": "プリコネR"
     },
     {
-      "title": "プリコネチャンネルRe:Dive 第420回 ～年末SP放送～",
-      "start_date": "2026-12-26",
-      "end_date": "2026-12-26",
-      "description": "公式YouTubeチャンネルにて20:00よりプレミア公開予定の年末特別番組。パーソナリティ（M・A・O、伊藤美来、立花理香）に加え、アネモネ役の立花日菜さんがゲスト出演し最新情報が公開されます。",
+      "title": "公式Webラジオ「プリコネチャンネルRe:Dive」第419回（配信延期）",
+      "start_date": "2026-12-09",
+      "end_date": "2026-12-09",
+      "description": "公式Webラジオ番組の第419回配信。当初12月9日19:00からの配信を予定していましたが、サーバー緊急メンテナンスに伴い配信延期が決定しました（振替配信日時は後日公式Xにて告知予定）。",
       "category": "real",
       "links": [
         {
-          "name": "公式サイト お知らせ",
-          "url": "https://priconne-redive.jp/news/information/27218/"
+          "name": "プリコネR 公式X",
+          "url": "https://x.com/priconne_redive"
         }
       ],
       "app_name": "プリコネR"
@@ -699,25 +681,25 @@
       "title": "復刻イベント「魔法少女ヘヴィキャリバー～エラの野望と正義の資格～」",
       "start_date": "2026-12-09",
       "end_date": "2026-12-23",
-      "description": "ゲーム内にて復刻開催されるイベント。ステージをクリアして「イベントPt」「遊園地チケット」「ポップコーンバケット」を集めることで、「カードデル」やショップで「ラブの神名文字」や家具「図書委員会のお布団セット」等の各種育成素材・アイテムを獲得できます。",
+      "description": "トリニティとゲヘナの自治区をまたぐボーダーランド遊園地を舞台としたストーリーイベントの復刻開催。ステージクリアで集めたアイテムを用いてイベント限定報酬の交換や、ミニゲーム「カードデル」による各種育成素材の獲得が可能です。",
       "category": "game",
       "links": [
         {
-          "name": "ブルーアーカイブ公式サイト お知らせ",
+          "name": "ブルーアーカイブ公式サイト",
           "url": "https://bluearchive.jp/"
         }
       ],
       "app_name": "ブルーアーカイブ"
     },
     {
-      "title": "ピックアップ募集「なぞった言葉が、私になった。」／各種復刻ピックアップ募集",
+      "title": "ピックアップ募集「なぞった言葉が、私になった。」／ 復刻ピックアップ募集「正義の味方の、あなたを追って。」「あなたの元気が、決意をくれた。」",
       "start_date": "2026-12-09",
       "end_date": "2026-12-23",
-      "description": "新規生徒である☆3「シミコ(マジカル)」のピックアップ募集「なぞった言葉が、私になった。」が開催。あわせて期間限定復刻ピックアップ募集として☆3「レイサ(マジカル)」、☆3「スズミ(マジカル)」、さらに恒常ピックアップとして☆3「ウイ」、☆3「ツクヨ」の募集も同時開催されます。",
+      "description": "新規生徒として☆3「シミコ(マジカル)」がピックアップ募集に登場。同時に、限定生徒である☆3「レイサ(マジカル)」および☆3「スズミ(マジカル)」の期間限定復刻ピックアップ募集が開催されます。",
       "category": "gacha",
       "links": [
         {
-          "name": "ブルーアーカイブ公式サイト お知らせ",
+          "name": "ブルーアーカイブ公式サイト",
           "url": "https://bluearchive.jp/"
         }
       ],
@@ -727,11 +709,11 @@
       "title": "キヴォトス合同火力演習「突破演習」",
       "start_date": "2026-12-09",
       "end_date": "2026-12-16",
-      "description": "ゲーム内戦闘コンテンツ「合同火力演習（突破演習）」が開催。任務Area5-3クリアを条件に挑戦でき、演習コインを集めて各種育成素材と交換可能です。",
+      "description": "限られた編成条件や特殊ルールのもとで部隊を指揮し、高い演習スコアを目指す合同火力演習「突破演習」がゲーム内で開催されます。",
       "category": "game",
       "links": [
         {
-          "name": "ブルーアーカイブ公式サイト お知らせ",
+          "name": "ブルーアーカイブ公式サイト",
           "url": "https://bluearchive.jp/"
         }
       ],
@@ -741,11 +723,25 @@
       "title": "大決戦「市街地戦・KAITEN FX Mk.0」",
       "start_date": "2026-12-16",
       "end_date": "2026-12-23",
-      "description": "大決戦「KAITEN FX Mk.0」が開催。屋内戦地形、防御タイプは特殊装甲・軽装備・弾力装甲、難易度「Insane」「Torment」の攻撃タイプは貫通属性となっています。",
+      "description": "3つの異なる防御タイプ（特殊装甲、軽装備、弾力装甲）のカイテンジャーに挑む大決戦イベント。難易度InsaneおよびTormentの攻撃タイプは貫通となります。",
       "category": "game",
       "links": [
         {
-          "name": "ブルーアーカイブ公式サイト お知らせ",
+          "name": "ブルーアーカイブ公式サイト",
+          "url": "https://bluearchive.jp/"
+        }
+      ],
+      "app_name": "ブルーアーカイブ"
+    },
+    {
+      "title": "ブルーアーカイブ POP UP STORE in 丸善ジュンク堂書店 2026",
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-31",
+      "description": "丸善ジュンク堂書店の国内4店舗（池袋本店、札幌店、名古屋栄店、梅田店）およびオンラインにて開催中のポップアップストア。「ペインタースタイル」をテーマにしたミレニアムサイエンススクールの生徒9名の描き下ろしイラスト限定グッズ販売や特典ノベルティ配布を実施しています。",
+      "category": "real",
+      "links": [
+        {
+          "name": "ブルーアーカイブ公式サイト",
           "url": "https://bluearchive.jp/"
         }
       ],
@@ -755,63 +751,49 @@
       "title": "ブルーアーカイブ 特設展 in animate 秋葉原ANNEX",
       "start_date": "2026-12-19",
       "end_date": "2027-01-31",
-      "description": "アニメイト秋葉原ANNEX 7階にて開催されるリアルイベント（入場無料）。過去の催事限定商品の復刻販売やサンプル展示、歴代KVパネル展示、特大タペストリー、日付入りフォトフレームの体験型フォトスポット、歴代公式PV放映、購入特典ステッカーや特製ショッパーの配布などを実施。",
+      "description": "アニメイト秋葉原ANNEX 7階にて開催される特設展示イベント。過去の催事で発売されたグッズの復刻販売やサンプル展示、歴代PV放映、日付入りフォトスポット、購入特典ステッカー配布などが実施されます。",
       "category": "real",
       "links": [
         {
-          "name": "アニメイト イベント特設ページ",
-          "url": "https://www.animate-onlineshop.jp/contents/fair_event/detail.php?id=112710"
+          "name": "ブルーアーカイブ公式サイト",
+          "url": "https://bluearchive.jp/"
         }
       ],
       "app_name": "ブルーアーカイブ"
     },
     {
-      "title": "ブルーアーカイブ 5周年スタンプラリー「冬晴れぽかぽか 計画ばっちり 博多さんぽ♪」",
+      "title": "ブルーアーカイブ 5周年スタンプラリー「冬晴れぽかぽか、計画ばっちり 博多さんぽ♪」",
       "start_date": "2026-12-25",
       "end_date": "2027-01-17",
-      "description": "福岡・博多エリア各所にて開催される5周年記念デジタルスタンプラリーイベント第5弾。博多のスポットを巡るデジタルスタンプラリーやオリジナル限定グッズの販売が行われます。",
+      "description": "福岡・博多エリア各所にて開催される5周年記念デジタルスタンプラリーの第5弾。冬服姿のミレニアムサイエンススクールの生徒たちをフィーチャーしたスポット巡りやオリジナルグッズの販売が実施されます。",
       "category": "real",
       "links": [
         {
-          "name": "博多スタンプラリー特設サイト",
-          "url": "https://bluearchive-5thstamp.jp/hakata/"
+          "name": "ブルーアーカイブ公式サイト",
+          "url": "https://bluearchive.jp/"
         }
       ],
       "app_name": "ブルーアーカイブ"
     },
     {
-      "title": "6周年記念リアルイベント「ブルアカふぇす！〜ろっく・うぃず・みー♪〜」",
+      "title": "ブルアカふぇす！～ろっく・うぃず・みー♪～（6周年記念リアルイベント）",
       "start_date": "2027-01-23",
       "end_date": "2027-01-24",
-      "description": "幕張メッセ国際展示場 展示ホール4〜6にて開催されるブルーアーカイブ6周年記念大型リアルイベント。展示コーナー、描き下ろしパネル、アトラクション、ステージプログラム、公式生放送、フードコーナー、物販などが展開されます（2026年12月現在、チケット各種の先行販売・抽選受付が進行中）。",
+      "description": "ブルーアーカイブの6周年を記念し、幕張メッセ国際展示場にて2日間にわたり開催される大型リアルイベント。キャスト出演の生放送ステージ、描き下ろしパネル展示、体感アトラクションなどが展開されます。",
       "category": "real",
       "links": [
         {
-          "name": "ブルアカふぇす！ 6周年記念特設サイト",
-          "url": "https://static.nexon.co.jp/cmn-jp/event/ba-6th-fes/index.html"
+          "name": "ブルーアーカイブ 6周年記念特設サイト",
+          "url": "https://bluearchive.jp/"
         }
       ],
       "app_name": "ブルーアーカイブ"
     },
     {
-      "title": "ストーリーイベント「Twinkle, twinkle, Crystal Ball」",
-      "start_date": "2026-11-13",
-      "end_date": "2026-12-11",
-      "description": "桜庭星羅が主役となるストーリーイベント。イベントプレイで獲得できる交換所メダルを集めることで、Sスタイル「神崎アーデルハイド(エンドロール)」やクォーツ等の各種報酬を獲得できます。",
-      "category": "game",
-      "links": [
-        {
-          "name": "ヘブンバーンズレッド 公式サイト",
-          "url": "https://heaven-burns-red.com/"
-        }
-      ],
-      "app_name": "ヘブンバーンズレッド"
-    },
-    {
-      "title": "期間限定ユニゾンガチャ（月城最中 ピックアップ）",
+      "title": "期間限定ユニゾンガチャ（SS<レゾナンス>[神獣異聞譚・剛武の獅子] 月城最中）",
       "start_date": "2026-11-27",
       "end_date": "2027-01-03",
-      "description": "蔵里見とのペアによる新ユニゾンスタイル「SS<レゾナンス>[神獣異聞譚・剛武の獅子] 月城最中」が期間限定で登場し、提供割合がアップしているガチャです。初回獲得時に限界突破Lv.1で入手可能です。",
+      "description": "新ユニゾンスタイル「SS<レゾナンス>[神獣異聞譚・剛武の獅子] 月城最中」（蔵里見とのユニゾンスタイル）がピックアップされる期間限定ガチャ。初回獲得時には限界突破Lv.1の状態で入手可能で、ボーナスゲージも搭載されています。",
       "category": "gacha",
       "links": [
         {
@@ -824,8 +806,8 @@
     {
       "title": "新ユニゾンスタイル登場記念 毎日無料10連ガチャ",
       "start_date": "2026-11-27",
-      "end_date": "2026-12-11",
-      "description": "新ユニゾンスタイルの実装を記念して開催されている毎日無料10連ガチャキャンペーン。スコアアタックの期間限定ミッション等と合わせて最大100連分を無料で引くことができます。",
+      "end_date": "2026-12-25",
+      "description": "新ユニゾンスタイル登場を記念したキャンペーン。期間中に1日1回10連ガチャを最大7回（最大70連分）無料で引くことができ、各10連目はS以上のスタイルが確定で出現します。",
       "category": "gacha",
       "links": [
         {
@@ -836,10 +818,10 @@
       "app_name": "ヘブンバーンズレッド"
     },
     {
-      "title": "ストーリーイベント「Honey Baby, Love Me, I love You」ピックアップ",
+      "title": "スコアアタックイベント#106 Thorned Colossus",
       "start_date": "2026-11-27",
       "end_date": "2026-12-11",
-      "description": "過去のストーリーイベント「Honey Baby, Love Me, I love You」が期間限定でピックアップ開催。対象イベントの交換所メダル獲得量が3倍となります。",
+      "description": "ボス「Thorned Colossus」に挑戦するスコアアタックイベント。期間限定ミッションをクリアすることで「S以上1体確定10連ガチャチケット」が最大3枚（30連分）獲得可能です。",
       "category": "game",
       "links": [
         {
@@ -850,10 +832,10 @@
       "app_name": "ヘブンバーンズレッド"
     },
     {
-      "title": "スコアアタックイベント#106",
-      "start_date": "2026-11-27",
+      "title": "ストーリーイベント「Twinkle, twinkle, Crystal Ball」",
+      "start_date": "2026-11-13",
       "end_date": "2026-12-11",
-      "description": "高いスコアを目指して強敵に挑むバトルイベント。スコア報酬や期間限定ミッション達成により、SS確定ガチャのカケラやスキルガイド、無料ガチャチケット等を獲得できます。",
+      "description": "第31F部隊の桜庭星羅がメインで活躍するストーリーイベント。限定交換所報酬や「桜庭星羅のフォーチュンミッション」の開催に加え、ボス「ウーズゲート」とのバトルが楽しめます。",
       "category": "game",
       "links": [
         {
@@ -864,70 +846,42 @@
       "app_name": "ヘブンバーンズレッド"
     },
     {
-      "title": "アーツバトル シーズン11",
-      "start_date": "2026-11-20",
+      "title": "『ヘブンバーンズレッド』公式生放送 ヘブバン情報局Vol.132",
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-10",
+      "description": "YouTube公式チャンネルにて配信される定期公式生放送。ゲーム内の最新情報や今後のアップデートスケジュールなどが発表されます。",
+      "category": "real",
+      "links": [
+        {
+          "name": "ヘブンバーンズレッド【公式】YouTubeチャンネル",
+          "url": "https://www.youtube.com/@heavenburnsred_official"
+        }
+      ],
+      "app_name": "ヘブンバーンズレッド"
+    },
+    {
+      "title": "イベント「聖なる灯の下、迷い子たちは」",
+      "start_date": "2026-12-09",
       "end_date": "2026-12-18",
-      "description": "専用デッキを構築して挑むアーツバトルのシーズン11。ランキングおよび累計報酬としてクォーツ、スキルガイド、アーツメダルなどを獲得可能です。",
+      "description": "ゲーム内イベント第8弾（トライライブ形式）。MyGO!!!!!を中心としたクリスマスストーリーが描かれ、イベント追加楽曲としてMyGO!!!!!のオリジナル新曲「叶有灯」が登場します。",
       "category": "game",
       "links": [
         {
-          "name": "ヘブンバーンズレッド 公式サイト",
-          "url": "https://heaven-burns-red.com/"
-        }
-      ],
-      "app_name": "ヘブンバーンズレッド"
-    },
-    {
-      "title": "恒星掃戦線#16 終焉を告げる邂逅Ⅱ",
-      "start_date": "2026-11-27",
-      "end_date": "2027-01-31",
-      "description": "高難易度コンテンツ「恒星掃戦線」の第16弾。シーズンメダルやクォーツ、「器用さ・精神・運のハイチャーム」などの育成アイテムを獲得できます。",
-      "category": "game",
-      "links": [
-        {
-          "name": "ヘブンバーンズレッド 公式サイト",
-          "url": "https://heaven-burns-red.com/"
-        }
-      ],
-      "app_name": "ヘブンバーンズレッド"
-    },
-    {
-      "title": "バトルシーズン 2026.12-2027.1",
-      "start_date": "2026-12-01",
-      "end_date": "2027-01-31",
-      "description": "定期開催されるバトルシーズン。期間内のミッション達成やシーズンポイントの獲得に応じて、クォーツ、万能スタイルピース、レリックオーブなどの豪華報酬を獲得できます。",
-      "category": "game",
-      "links": [
-        {
-          "name": "ヘブンバーンズレッド 公式サイト",
-          "url": "https://heaven-burns-red.com/"
-        }
-      ],
-      "app_name": "ヘブンバーンズレッド"
-    },
-    {
-      "title": "チャレンジライブイベント「光、ゆびのすきまから。」",
-      "start_date": "2026-11-29",
-      "end_date": "2026-12-08",
-      "description": "「millsage」を主役としたゲーム内チャレンジライブイベント。彗星ライジング一次審査に向けた音源録音を巡るストーリーが展開されます。イベント楽曲として『反照は背理』が実装され、イベント報酬としてSRメンバー「[瞳の奥に抱えるもの] 浜崎まほろ」やSRスナップ「喜びをかわして」などを獲得できます。",
-      "category": "game",
-      "links": [
-        {
-          "name": "バンドリ！アワーノーツ 公式サイト",
+          "name": "『BanG Dream! Our Notes』公式サイト",
           "url": "https://bang-dream-on.bushimo.jp/"
         }
       ],
       "app_name": "アワーノーツ"
     },
     {
-      "title": "「誰が為のサクリファイスガチャ」",
-      "start_date": "2026-11-29",
-      "end_date": "2026-12-09",
-      "description": "イベント「光、ゆびのすきまから。」に合わせた期間限定ピックアップガチャ。新登場メンバーとしてSSR[終わりをくれる光]和泉朋花、SSR[願いのため、光となる]汐見蛍、新登場スナップとしてSSR[歓喜と恍惚の中で]和泉朋花、SSR[凍りつくほどの旋律]伊沢なつめがピックアップされています。",
+      "title": "ルミエール・ド・ノエルガチャ",
+      "start_date": "2026-12-09",
+      "end_date": "2026-12-19",
+      "description": "クリスマスシーズンに合わせた期間限定ピックアップガチャ。期間限定メンバーとして「SSR 千早愛音」「SSR 長崎そよ」、期間限定スナップとして「SSR 高松燈」「SSR MyGO!!!!!」が新登場します。",
       "category": "gacha",
       "links": [
         {
-          "name": "バンドリ！アワーノーツ 公式サイト",
+          "name": "『BanG Dream! Our Notes』公式サイト",
           "url": "https://bang-dream-on.bushimo.jp/"
         }
       ],
@@ -937,25 +891,25 @@
       "title": "一家Dumb Rock! 1st GIG「ピース＆グルーヴ」",
       "start_date": "2026-12-12",
       "end_date": "2026-12-12",
-      "description": "会場：duo MUSIC EXCHANGE（東京・渋谷）。『バンドリ！アワーノーツ』発の新バンド「一家Dumb Rock!（いっかだんらん）」による初の単独ライブ。出演は須賀蕾叶役・橘めい、馬橋心玖役・涼泉桜花ほか。来場者特典としてゲーム内で使用できる特典ステッカーのシリアルコードが配布されます。",
+      "description": "『バンドリ！アワーノーツ』に登場する新バンド「一家Dumb Rock!」による初の単独ライブ。会場は東京・duo MUSIC EXCHANGEにて開催されます。",
       "category": "real",
       "links": [
         {
-          "name": "BanG Dream!（バンドリ！）公式サイト ライブ情報",
-          "url": "https://bang-dream.com/"
+          "name": "公演詳細ページ",
+          "url": "https://bang-dream.com/events/ikka-dumb-rock_1st/"
         }
       ],
       "app_name": "アワーノーツ"
     },
     {
-      "title": "『バンドリ！アワーノーツ』× Gratte（グラッテ） コラボカフェ",
+      "title": "バンドリ！アワーノーツ × アニメイト グラッテ（Gratte）コラボ",
       "start_date": "2026-12-21",
       "end_date": "2027-01-31",
-      "description": "全国のアニメイトカフェグラッテ12店舗（アニメイト池袋本店、秋葉原、渋谷、横浜ビブレなど）にて開催されるコラボイベント。『バンドリ！アワーノーツ』に登場する5バンド全25人のグラフィックラテやアイシングクッキー、アイスを販売。注文特典として限定ブロマイド（全5種ランダム）がプレゼントされます。",
+      "description": "全国のアニメイト グラッテ12店舗で開催されるコラボカフェ。ゲーム内5バンド全25人の絵柄を選べるグラフィックラテやアイシングクッキー、アイシングアイスが提供され、メニュー1点注文ごとに集合ブロマイド（全5種）がランダムで配布されます。",
       "category": "real",
       "links": [
         {
-          "name": "バンドリ！アワーノーツ 公式サイト",
+          "name": "『BanG Dream! Our Notes』公式サイト",
           "url": "https://bang-dream-on.bushimo.jp/"
         }
       ],
@@ -965,122 +919,172 @@
       "title": "millsage LIVE 001「極夜」",
       "start_date": "2026-12-25",
       "end_date": "2026-12-25",
-      "description": "会場：Spotify O-WEST（東京・渋谷）。『バンドリ！アワーノーツ』に登場する新バンド「millsage（ミルサージュ）」による単独ライブ公演です。",
+      "description": "『バンドリ！アワーノーツ』に登場する新バンド「millsage」の記念すべき1st単独ライブ。会場は東京・Spotify O-WESTにて開催されます。",
       "category": "real",
       "links": [
         {
-          "name": "BanG Dream!（バンドリ！）公式サイト ライブ情報",
+          "name": "公演詳細ページ",
+          "url": "https://bang-dream.com/events/millsage_1st/"
+        }
+      ],
+      "app_name": "アワーノーツ"
+    },
+    {
+      "title": "millsage × 一家Dumb Rock! SPECIAL LIVE",
+      "start_date": "2027-01-11",
+      "end_date": "2027-01-11",
+      "description": "『バンドリ！アワーノーツ』発の新バンド「millsage」と「一家Dumb Rock!」の2バンドによる合同スペシャルライブ。会場は東京・Kanadevia Hallにて開催されます。",
+      "category": "real",
+      "links": [
+        {
+          "name": "BanG Dream!（バンドリ！）公式サイト イベント情報",
           "url": "https://bang-dream.com/"
         }
       ],
       "app_name": "アワーノーツ"
     },
     {
-      "title": "新章解放イベント「渡界邂逅」前半",
+      "title": "新章解放イベント「渡界邂逅」",
       "start_date": "2026-12-01",
       "end_date": "2026-12-15",
-      "description": "第2部開幕に伴う新章解放イベント「渡界邂逅（ファースト・コンタクト）」の前半が開催。海の向こうから訪れた留学生団「ステラマリス」がザルトゥーム島に上陸するメインストーリーが描かれ、イベントクエストを攻略することで各種育成素材やガチャチケットなどの報酬を獲得できます。",
+      "description": "メインストーリー第2部開幕を記念した新章解放イベント。12月1日より前半、12月8日より後半が開催。ザルトゥーム島に渡界評議会の留学生団『ステラマリス』が上陸する新たな物語が展開されます。",
       "category": "game",
       "links": [
         {
-          "name": "マブラヴ ガールズガーデン 公式サイト",
+          "name": "マブラヴ ガールズガーデン公式サイト",
           "url": "https://muvluv-girls-garden.com/"
         },
         {
-          "name": "マブラヴ ガールズガーデン 公式X",
+          "name": "公式X",
           "url": "https://x.com/Muvluv_GG"
         }
       ],
       "app_name": "マブラヴ ガールズガーデン"
     },
     {
-      "title": "NEW CHARACTERピックアップガチャ「リーリヤ・オリエンス」",
+      "title": "復刻コラボイベント「STRANGERS I」",
       "start_date": "2026-12-01",
       "end_date": "2026-12-15",
-      "description": "新章解放に伴い登場した新SSRキャラクター【聖導神国の聖女】リーリヤ・オリエンス（コミカル属性・サポート）の排出率がアップする期間限定ピックアップガチャです。",
-      "category": "gacha",
-      "links": [
-        {
-          "name": "マブラヴ ガールズガーデン 公式サイト",
-          "url": "https://muvluv-girls-garden.com/"
-        }
-      ],
-      "app_name": "マブラヴ ガールズガーデン"
-    },
-    {
-      "title": "復刻コラボイベント「STRANGERS I」前半",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-15",
-      "description": "『マブラヴ オルタネイティヴ』との復刻コラボイベント「STRANGERS I」の前半が開催。別世界からザルトゥーム島へと迷い込んできたパイロットたちとのシナリオおよびイベントバトルを楽しめます。",
+      "description": "『マブラヴ オルタネイティヴ』との復刻コラボレーションイベント。12月1日より前半、12月8日より後半が開催され、イベント進行でガチャチケットや特別なメモリーなどの報酬を獲得できます。",
       "category": "game",
       "links": [
         {
-          "name": "マブラヴ ガールズガーデン 公式サイト",
+          "name": "マブラヴ ガールズガーデン公式サイト",
           "url": "https://muvluv-girls-garden.com/"
-        }
-      ],
-      "app_name": "マブラヴ ガールズガーデン"
-    },
-    {
-      "title": "復刻限定ピックアップガチャ「鑑純夏」",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-15",
-      "description": "復刻コラボイベント「STRANGERS I」の開催に合わせ、コラボ限定SSRキャラクター【唯一無二の幼なじみ】鑑純夏が復刻登場するピックアップガチャです。",
-      "category": "gacha",
-      "links": [
+        },
         {
-          "name": "マブラヴ ガールズガーデン 公式サイト",
-          "url": "https://muvluv-girls-garden.com/"
+          "name": "公式X",
+          "url": "https://x.com/Muvluv_GG"
         }
       ],
       "app_name": "マブラヴ ガールズガーデン"
     },
     {
-      "title": "新章解放イベント「渡界邂逅」後半",
-      "start_date": "2026-12-15",
-      "end_date": "2026-12-29",
-      "description": "第2部新章解放イベント「渡界邂逅」の後半パートが開催予定。新たなストーリーエピソードや高難易度クエスト、交換所報酬の追加が実施されます。",
+      "title": "第8回 サークル対抗制圧戦",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-11",
+      "description": "サークルメンバーと協力して各拠点の敵を撃破していく対抗戦イベント。12月6日より後半戦が開催されています。",
       "category": "game",
       "links": [
         {
-          "name": "マブラヴ ガールズガーデン 公式サイト",
+          "name": "マブラヴ ガールズガーデン公式サイト",
           "url": "https://muvluv-girls-garden.com/"
         }
       ],
       "app_name": "マブラヴ ガールズガーデン"
     },
     {
-      "title": "NEW CHARACTERピックアップガチャ「アヤ・モノヴェ」",
-      "start_date": "2026-12-15",
-      "end_date": "2026-12-29",
-      "description": "新チーム「ステラマリス」所属の新SSRキャラクター【辺境軍国の武人】アヤ・モノヴェが新登場し、排出率がアップする期間限定ピックアップガチャです。",
+      "title": "NEW CHARACTERピックアップガチャ【アヤ・モノヴェ】",
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-22",
+      "description": "新章解放イベント「渡界邂逅」後半開催に伴い追加された新SSRキャラクター「【辺境軍国の武人】アヤ・モノヴェ」の出現率がアップするピックアップガチャです。",
       "category": "gacha",
       "links": [
         {
-          "name": "マブラヴ ガールズガーデン 公式サイト",
+          "name": "マブラヴ ガールズガーデン公式サイト",
+          "url": "https://muvluv-girls-garden.com/"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/Muvluv_GG"
+        }
+      ],
+      "app_name": "マブラヴ ガールズガーデン"
+    },
+    {
+      "title": "PickUPガチャ【聖導神国の聖女】リーリヤ・オリエンス",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-15",
+      "description": "第2部開幕・イベント「渡界邂逅」前半に合わせて登場した新SSRキャラクター「【聖導神国の聖女】リーリヤ・オリエンス」のピックアップガチャです。",
+      "category": "gacha",
+      "links": [
+        {
+          "name": "マブラヴ ガールズガーデン公式サイト",
+          "url": "https://muvluv-girls-garden.com/"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/Muvluv_GG"
+        }
+      ],
+      "app_name": "マブラヴ ガールズガーデン"
+    },
+    {
+      "title": "復刻LIMITED CHARACTERピックアップガチャ【稀代の狙撃手】珠瀬壬姫",
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-22",
+      "description": "「STRANGERS I」復刻後半に伴い開催される、コラボ限定SSRキャラクター「【稀代の狙撃手】珠瀬壬姫」の期間限定復刻ピックアップガチャです。",
+      "category": "gacha",
+      "links": [
+        {
+          "name": "マブラヴ ガールズガーデン公式サイト",
           "url": "https://muvluv-girls-garden.com/"
         }
       ],
       "app_name": "マブラヴ ガールズガーデン"
     },
     {
-      "title": "初星学園HR ～2026年末も一度きりきりだもんねSP～",
-      "start_date": "2026-12-21",
-      "end_date": "2026-12-21",
-      "description": "「学園アイドルマスター」の公式生配信番組。佑芽・ことね・清夏・麻央のガラクタロードに関する情報や年末年始のゲーム情報、3rdライブの続報などが発表予定。出演は飯田ヒカル（藤田ことね役）、七瀬つむぎ（有村麻央役）、湊みや（紫雲清夏役）、薄井友里（姫崎莉波役）、松田彩音（花海佑芽役）、山本亮プロデューサー。YouTube Live・ニコニコ生放送・公式Xにて配信。",
+      "title": "復刻LIMITED CHARACTERピックアップガチャ【天命を受けし剣術乙女】御剣冥夜",
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-22",
+      "description": "「STRANGERS I」復刻後半に伴い開催される、コラボ限定SSRキャラクター「【天命を受けし剣術乙女】御剣冥夜」の期間限定復刻ピックアップガチャです。",
+      "category": "gacha",
+      "links": [
+        {
+          "name": "マブラヴ ガールズガーデン公式サイト",
+          "url": "https://muvluv-girls-garden.com/"
+        }
+      ],
+      "app_name": "マブラヴ ガールズガーデン"
+    },
+    {
+      "title": "コミックマーケット109「マブラヴシリーズ」ブース出展",
+      "start_date": "2026-12-29",
+      "end_date": "2026-12-31",
+      "description": "東京国際展示場（東京ビッグサイト）西展示棟4ホール（No.1431）の「マブラヴシリーズ」ブースに『マブラヴ ガールズガーデン』が出展。描き下ろしキービジュアルグッズを含んだ「C109マブラヴプレミアムセット」や「マブガルセット」の販売、展示などが実施されます。",
       "category": "real",
       "links": [
         {
-          "name": "アイドルマスター ポータル 告知記事",
-          "url": "https://idolmaster-official.jp/"
+          "name": "マブラヴシリーズ C109特設サイト",
+          "url": "https://muvluv.com/c109/"
         },
         {
-          "name": "YouTube Live 配信URL",
-          "url": "https://youtube.com/live/Q3fWy8cu4SQ"
-        },
+          "name": "マブラヴ ガールズガーデン公式X",
+          "url": "https://x.com/Muvluv_GG"
+        }
+      ],
+      "app_name": "マブラヴ ガールズガーデン"
+    },
+    {
+      "title": "どやっと☆年末初星クイズ！",
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-21",
+      "description": "ゲーム内アイテム交換所で回答券を使ってクイズに回答し、正解時に報酬が獲得できる年末クイズイベント。正解発表は12月21日の公式生配信にて行われます。",
+      "category": "game",
+      "links": [
         {
-          "name": "ニコニコ生放送 配信URL",
-          "url": "https://live.nicovideo.jp/watch/lv351923887"
+          "name": "学園アイドルマスター 公式サイト",
+          "url": "https://gakuen.idolmaster-official.jp/"
         }
       ],
       "app_name": "学園アイドルマスター"
@@ -1089,7 +1093,7 @@
       "title": "標 手毬＆莉波 ガシャ",
       "start_date": "2026-12-08",
       "end_date": "2026-12-15",
-      "description": "ゲーム内にて開催されるピックアップガシャ。新プロデュースアイドルとしてSSR【標】月村手毬およびSSR【標】姫崎莉波が登場。",
+      "description": "期間限定ピックアップガシャ。新プロデュースアイドルとしてSSR【標】月村手毬およびSSR【標】姫崎莉波が登場します。",
       "category": "gacha",
       "links": [
         {
@@ -1100,39 +1104,43 @@
       "app_name": "学園アイドルマスター"
     },
     {
-      "title": "どやっと☆年末初星クイズ！",
-      "start_date": "2026-12-08",
-      "end_date": "2026-12-21",
-      "description": "ゲーム内で問題に回答し、正解することで各種報酬を獲得できるクイズイベント。正解発表は12月21日19時開始予定の「初星学園HR」生配信内で行われる予定。",
-      "category": "game",
-      "links": [
-        {
-          "name": "学園アイドルマスター 公式サイト",
-          "url": "https://gakuen.idolmaster-official.jp/"
-        }
-      ],
-      "app_name": "学園アイドルマスター"
-    },
-    {
-      "title": "学園アイドルマスター ハツボシストア（Shibuya Sakura Stage）",
-      "start_date": "2026-12-18",
-      "end_date": "2026-12-20",
-      "description": "東京都・Shibuya Sakura Stage SHIBUYAサイド 3Fの「学園アイドルマスター ハツボシストア」にて開催される物販イベント。事前入店整理券受付等を実施。",
+      "title": "学園アイドルマスター × ROUND1 vol.2 コラボキャンペーン",
+      "start_date": "2026-12-01",
+      "end_date": "2027-01-31",
+      "description": "全国のラウンドワン店舗で開催されるコラボレーション第2弾。コラボメニューやアレンジドリンク、限定ノベルティ付きコラボパック、グッズ販売、カラオケコラボルームなどが展開されます（12月25日より後半施策へ切替）。",
       "category": "real",
       "links": [
         {
-          "name": "学園アイドルマスター 公式サイト",
-          "url": "https://gakuen.idolmaster-official.jp/"
+          "name": "ROUND1 コラボ特設サイト",
+          "url": "https://www.round1.co.jp/collaboration/gakuenidolmaster/"
         }
       ],
       "app_name": "学園アイドルマスター"
     },
     {
-      "title": "香名江登場記念！ みんなでメイドになろう！パネルミッション",
-      "start_date": "2026-11-16",
-      "end_date": "2026-12-31",
-      "description": "氷渡香名江のプロデュースアイドル実装を記念したゲーム内パネルミッション。ミッションを達成することで報酬を獲得できる。",
-      "category": "game",
+      "title": "初星学園HR ～2026年末も一度きりきりだもんねSP～",
+      "start_date": "2026-12-21",
+      "end_date": "2026-12-21",
+      "description": "YouTube Liveやニコニコ生放送、公式Xにて19:00より配信予定の公式情報生番組。花海佑芽・藤田ことね・紫雲清夏・有村麻央のガラクタロードに関する情報や、年末年始のゲーム内最新情報、3rdライブに関する続報などが発表されます。",
+      "category": "real",
+      "links": [
+        {
+          "name": "アイドルマスター ポータル 告知ページ",
+          "url": "https://idolmaster-official.jp/"
+        },
+        {
+          "name": "YouTube Live 配信ページ",
+          "url": "https://youtube.com/live/Q3fWy8cu4SQ"
+        }
+      ],
+      "app_name": "学園アイドルマスター"
+    },
+    {
+      "title": "プラチナガシャ ラインナップ更新",
+      "start_date": "2026-12-26",
+      "end_date": "2026-12-26",
+      "description": "プラチナガシャおよびサポート交換・フラワー交換ラインナップの定期更新が11:00に実施されます。",
+      "category": "gacha",
       "links": [
         {
           "name": "学園アイドルマスター 公式サイト",
